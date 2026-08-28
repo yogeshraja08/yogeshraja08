@@ -25,4 +25,4 @@
 - **Certifications:** UI/UX Design (2025), Google Developers Student Club Python Participant (2024)
 
 ### 📊 GitHub Stats
-![GitHub Stats](https://streak-stats.demolab.com?user=yogeshraja08&theme=radical&hide_border=true)
+![GitHub Stats](https://streak-stats.demolab.com?user=yogeshraja08)
