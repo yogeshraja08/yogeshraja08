@@ -25,7 +25,4 @@
 - **Certifications:** UI/UX Design (2025), Google Developers Student Club Python Participant (2024)
 
 ### 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yogeshraja08&show_icons=true&theme=radical" alt="Yogesh Raja's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshraja08&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+![GitHub Stats](https://streak-stats.demolab.com?user=yogeshraja08&theme=radical&hide_border=true)
